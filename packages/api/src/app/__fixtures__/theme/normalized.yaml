@@ -1,0 +1,5 @@
+version: 2.3.17
+interface:
+  theme: ' clickhouse '
+  schedules:
+    projectId: ' chat-project '
