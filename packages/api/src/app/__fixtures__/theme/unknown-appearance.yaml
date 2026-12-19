@@ -1,0 +1,12 @@
+version: 1.3.17
+cache: false
+interface:
+  modelSelect: true
+  theme:
+    version: 1
+    name: acme
+    modes:
+      light:
+        appearance:
+          controlRadius: 3px
+          futureSpacing: 3rem
