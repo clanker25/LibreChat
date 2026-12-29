@@ -1,0 +1,17 @@
+version: 0.3.8
+cache: true
+interface:
+  remoteAgents:
+    use: false
+endpoints:
+  agents:
+    remoteApi:
+      integrations:
+        mode: delegated
+        resources:
+          warehouse:
+            url: https://warehouse.example/mcp
+            credentialMode: stored_oauth
+            issuer: https://issuer.example/
+            audience: warehouse
+            scopes: [read]
